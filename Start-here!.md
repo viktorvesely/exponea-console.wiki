@@ -1,5 +1,5 @@
 # Let’s start
-Hi dev, thank you for contributing or fixing anything in this project. Your work __is appreciated__ ❤
+Hi, thank you for contributing or fixing anything in this project. Your work __is appreciated__ ❤
 
 ## Terminology
 Firstly let’s make sure that you are familiar with the terminology used in this documentation
